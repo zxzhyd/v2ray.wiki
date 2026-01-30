@@ -1,3 +1,6 @@
+安装 V2Ray
+<pre><code>bash <(wget -qO- -o- https://github.com/zxzhyd/v2ray/raw/master/install.sh)</code></pre>
+
 前言
 此 V2Ray 翻墙教程完完全全是为小白准备的，从购买 VPS 到使用 SSH 登录并使用 V2Ray 一键安装脚本配置 V2Ray
 
@@ -34,5 +37,3 @@ V2Ray 安装完成
 V2Ray 高级玩法
 配置 VMess-WS-TLS ， VLESS-gRPC-TLS，动态端口等
 
-安装 V2Ray
-<pre><code>bash <(wget -qO- -o- https://github.com/233boy/v2ray/raw/master/install.sh)</code></pre>
