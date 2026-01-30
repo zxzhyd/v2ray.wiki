@@ -35,4 +35,4 @@ V2Ray 高级玩法
 配置 VMess-WS-TLS ， VLESS-gRPC-TLS，动态端口等
 
 安装 V2Ray
-`bash <(wget -qO- -o- https://github.com/233boy/v2ray/raw/master/install.sh)`
+<pre><code>bash <(wget -qO- -o- https://github.com/233boy/v2ray/raw/master/install.sh)</code></pre>
